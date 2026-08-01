@@ -20,7 +20,7 @@
 
 ```yaml
 Name      : Manikanta K
-Education : B.E Computer Science (Data Science)
+Education : B.E Computer Science (Data Science) at SSIT
 City      : Tumakuru, Karnataka
 Country   : India
 Learning  : Python, DSA, React, AI
